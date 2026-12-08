@@ -7,6 +7,4 @@ binding = "DB"
 database_name = "lms_forum_db"
 database_id = "46451dd0-bc42-4c82-ab71-d6d5d9acf449"
 
-workers_dev = true
 
-workers_dev = true
