@@ -1,0 +1,8 @@
+name = "lady-manners-forum"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lms_forum_db"
+database_id = "46451dd0-bc42-4c82-ab71-d6d5d9acf449"
